@@ -1,30 +1,12 @@
 {
-  "generatedAt": "2026-11-29T00:43:22.594Z",
+  "generatedAt": "2026-11-29T08:08:28.302Z",
   "timezone": "America/New_York",
-  "day": "Saturday",
-  "date": "2026-11-28",
-  "count": 20,
+  "day": "Sunday",
+  "date": "2026-11-29",
+  "count": 16,
   "events": [
     {
-      "id": "c3883b6bb5007fc4",
-      "title": "Saturday Brunch Bowling",
-      "venue": "Radio Social",
-      "address": "20 Carlson Rd",
-      "neighborhood": "",
-      "category": "bowling",
-      "coordinates": {
-        "lat": 43.1504626,
-        "lng": -77.5614512
-      },
-      "startTime": "2026-11-28T16:00:00.000Z",
-      "endTime": "2026-11-28T20:00:00.000Z",
-      "weekday": "Saturday",
-      "source": "recurring",
-      "link": "",
-      "description": "Lanes, coffee, and a bloody mary."
-    },
-    {
-      "id": "31fc0554d0bda7d9",
+      "id": "fe3d1ca3720eb9e5",
       "title": "Wild Horse Nine",
       "venue": "The Little Theatre",
       "address": "240 East Ave",
@@ -34,16 +16,16 @@
         "lat": 43.1544,
         "lng": -77.5959
       },
-      "startTime": "2026-11-28T16:30:00.000Z",
-      "endTime": "2026-11-28T18:28:00.000Z",
-      "weekday": "Saturday",
+      "startTime": "2026-11-29T16:30:00.000Z",
+      "endTime": "2026-11-29T18:28:00.000Z",
+      "weekday": "Sunday",
       "source": "The Little Theatre",
       "link": "https://thelittle.org/wildhorsenine/",
       "description": "OPENS NOVEMBER 6 | Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Spy shenanigans ensue. Written and directed by Martin McDonagh (In Bruges, The Banshees of Inisherin)."
     },
     {
-      "id": "807434bfb2a5d83e",
-      "title": "Club Kid",
+      "id": "9a43c11e37d28c1b",
+      "title": "Fatherland",
       "venue": "The Little Theatre",
       "address": "240 East Ave",
       "neighborhood": "East End",
@@ -52,15 +34,33 @@
         "lat": 43.1544,
         "lng": -77.5959
       },
-      "startTime": "2026-11-28T16:45:00.000Z",
-      "endTime": "2026-11-28T18:47:00.000Z",
-      "weekday": "Saturday",
+      "startTime": "2026-11-29T16:45:00.000Z",
+      "endTime": "2026-11-29T18:07:00.000Z",
+      "weekday": "Sunday",
       "source": "The Little Theatre",
-      "link": "https://thelittle.org/clubkid/",
-      "description": "OPENS FRIDAY NOVEMBER 20 | A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had. Written, directed by, and starring Jordan Firstman."
+      "link": "https://thelittle.org/fatherland/",
+      "description": "OPENS NOVEMBER 20 | In 1949, the writer Thomas Mann (Hanns Zischler), returning from sixteen years of exile in the US, and his daughter Erika (Sandra Hüller) drive across a divided Germany, from the Allied-occupied city of Frankfurt to Soviet-controlled Weimar."
     },
     {
-      "id": "0fa963ff6b2869a9",
+      "id": "d1d4ceb22ec8a54b",
+      "title": "Funday Funday",
+      "venue": "Lux Lounge",
+      "address": "666 South Ave",
+      "neighborhood": "",
+      "category": "drink-special",
+      "coordinates": {
+        "lat": 43.14624,
+        "lng": -77.60555
+      },
+      "startTime": "2026-11-29T17:00:00.000Z",
+      "endTime": "2026-11-30T01:00:00.000Z",
+      "weekday": "Sunday",
+      "source": "recurring",
+      "link": "",
+      "description": "Day-drink cans and a lazy South Ave patio."
+    },
+    {
+      "id": "362acc9cb4be9158",
       "title": "Paper Tiger",
       "venue": "The Little Theatre",
       "address": "240 East Ave",
@@ -70,69 +70,123 @@
         "lat": 43.1544,
         "lng": -77.5959
       },
-      "startTime": "2026-11-28T17:00:00.000Z",
-      "endTime": "2026-11-28T18:55:00.000Z",
-      "weekday": "Saturday",
+      "startTime": "2026-11-29T17:00:00.000Z",
+      "endTime": "2026-11-29T18:55:00.000Z",
+      "weekday": "Sunday",
       "source": "The Little Theatre",
       "link": "https://thelittle.org/paper-tiger-2026/",
       "description": "OPENS WEDNESDAY, NOVEMBER 25 | Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences. Starring Adam Driver, Miles Teller, and Scarlett Johansson"
     },
     {
-      "id": "b1999b3c25c1e192",
-      "title": "South Wedge Cask Night",
+      "id": "3b1d83baeee2a8d2",
+      "title": "Club Kid",
+      "venue": "The Little Theatre",
+      "address": "240 East Ave",
+      "neighborhood": "East End",
+      "category": "Movies",
+      "coordinates": {
+        "lat": 43.1544,
+        "lng": -77.5959
+      },
+      "startTime": "2026-11-29T17:15:00.000Z",
+      "endTime": "2026-11-29T19:17:00.000Z",
+      "weekday": "Sunday",
+      "source": "The Little Theatre",
+      "link": "https://thelittle.org/clubkid/",
+      "description": "OPENS FRIDAY NOVEMBER 20 | A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had. Written, directed by, and starring Jordan Firstman."
+    },
+    {
+      "id": "fde940d2e97a1a28",
+      "title": "Wild Horse Nine",
+      "venue": "The Little Theatre",
+      "address": "240 East Ave",
+      "neighborhood": "East End",
+      "category": "Movies",
+      "coordinates": {
+        "lat": 43.1544,
+        "lng": -77.5959
+      },
+      "startTime": "2026-11-29T19:30:00.000Z",
+      "endTime": "2026-11-29T21:28:00.000Z",
+      "weekday": "Sunday",
+      "source": "The Little Theatre",
+      "link": "https://thelittle.org/wildhorsenine/",
+      "description": "OPENS NOVEMBER 6 | Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Spy shenanigans ensue. Written and directed by Martin McDonagh (In Bruges, The Banshees of Inisherin)."
+    },
+    {
+      "id": "0d97e7ad1a9276ab",
+      "title": "The Only Living Pickpocket in New York",
+      "venue": "The Little Theatre",
+      "address": "240 East Ave",
+      "neighborhood": "East End",
+      "category": "Movies",
+      "coordinates": {
+        "lat": 43.1544,
+        "lng": -77.5959
+      },
+      "startTime": "2026-11-29T19:45:00.000Z",
+      "endTime": "2026-11-29T21:13:00.000Z",
+      "weekday": "Sunday",
+      "source": "The Little Theatre",
+      "link": "https://thelittle.org/the-only-living-pickpocket-in-new-york/",
+      "description": "OPENS OCTOBER 30 | When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it."
+    },
+    {
+      "id": "b5fe9847c216bb8d",
+      "title": "Paper Tiger",
+      "venue": "The Little Theatre",
+      "address": "240 East Ave",
+      "neighborhood": "East End",
+      "category": "Movies",
+      "coordinates": {
+        "lat": 43.1544,
+        "lng": -77.5959
+      },
+      "startTime": "2026-11-29T20:00:00.000Z",
+      "endTime": "2026-11-29T21:55:00.000Z",
+      "weekday": "Sunday",
+      "source": "The Little Theatre",
+      "link": "https://thelittle.org/paper-tiger-2026/",
+      "description": "OPENS WEDNESDAY, NOVEMBER 25 | Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences. Starring Adam Driver, Miles Teller, and Scarlett Johansson"
+    },
+    {
+      "id": "dfc0830c42a9c2b1",
+      "title": "Club Kid",
+      "venue": "The Little Theatre",
+      "address": "240 East Ave",
+      "neighborhood": "East End",
+      "category": "Movies",
+      "coordinates": {
+        "lat": 43.1544,
+        "lng": -77.5959
+      },
+      "startTime": "2026-11-29T20:15:00.000Z",
+      "endTime": "2026-11-29T22:17:00.000Z",
+      "weekday": "Sunday",
+      "source": "The Little Theatre",
+      "link": "https://thelittle.org/clubkid/",
+      "description": "OPENS FRIDAY NOVEMBER 20 | A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had. Written, directed by, and starring Jordan Firstman."
+    },
+    {
+      "id": "ab66eec6dcb82f96",
+      "title": "Sunday Funday Trivia",
       "venue": "Tap & Mallet",
       "address": "381 Gregory St",
       "neighborhood": "",
-      "category": "drink-special",
+      "category": "trivia",
       "coordinates": {
         "lat": 43.14682,
         "lng": -77.60347
       },
-      "startTime": "2026-11-28T19:00:00.000Z",
-      "endTime": "2026-11-29T03:00:00.000Z",
-      "weekday": "Saturday",
+      "startTime": "2026-11-29T21:00:00.000Z",
+      "endTime": "2026-11-29T23:30:00.000Z",
+      "weekday": "Sunday",
       "source": "recurring",
       "link": "",
-      "description": "One-off casks and a packed Gregory St bar."
+      "description": "Low-stakes quiz and pub pies."
     },
     {
-      "id": "843099b5f2addc52",
-      "title": "Wild Horse Nine",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-28T19:30:00.000Z",
-      "endTime": "2026-11-28T21:28:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/wildhorsenine/",
-      "description": "OPENS NOVEMBER 6 | Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Spy shenanigans ensue. Written and directed by Martin McDonagh (In Bruges, The Banshees of Inisherin)."
-    },
-    {
-      "id": "4c484dae90302c3d",
-      "title": "Paper Tiger",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-28T19:30:00.000Z",
-      "endTime": "2026-11-28T21:25:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/paper-tiger-2026/",
-      "description": "OPENS WEDNESDAY, NOVEMBER 25 | Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences. Starring Adam Driver, Miles Teller, and Scarlett Johansson"
-    },
-    {
-      "id": "8ced53459c1b9554",
+      "id": "8199cc24bdb2718e",
       "title": "Fatherland",
       "venue": "The Little Theatre",
       "address": "240 East Ave",
@@ -142,195 +196,15 @@
         "lat": 43.1544,
         "lng": -77.5959
       },
-      "startTime": "2026-11-28T19:45:00.000Z",
-      "endTime": "2026-11-28T21:07:00.000Z",
-      "weekday": "Saturday",
+      "startTime": "2026-11-29T23:00:00.000Z",
+      "endTime": "2026-11-30T00:22:00.000Z",
+      "weekday": "Sunday",
       "source": "The Little Theatre",
       "link": "https://thelittle.org/fatherland/",
       "description": "OPENS NOVEMBER 20 | In 1949, the writer Thomas Mann (Hanns Zischler), returning from sixteen years of exile in the US, and his daughter Erika (Sandra Hüller) drive across a divided Germany, from the Allied-occupied city of Frankfurt to Soviet-controlled Weimar."
     },
     {
-      "id": "34fdf5a2713328f9",
-      "title": "Club Kid",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-28T20:00:00.000Z",
-      "endTime": "2026-11-28T22:02:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/clubkid/",
-      "description": "OPENS FRIDAY NOVEMBER 20 | A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had. Written, directed by, and starring Jordan Firstman."
-    },
-    {
-      "id": "5442aabfd40787d8",
-      "title": "Club Kid",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-28T23:00:00.000Z",
-      "endTime": "2026-11-29T01:02:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/clubkid/",
-      "description": "OPENS FRIDAY NOVEMBER 20 | A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had. Written, directed by, and starring Jordan Firstman."
-    },
-    {
-      "id": "e091e01715a88193",
-      "title": "Paper Tiger",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-28T23:15:00.000Z",
-      "endTime": "2026-11-29T01:10:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/paper-tiger-2026/",
-      "description": "OPENS WEDNESDAY, NOVEMBER 25 | Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences. Starring Adam Driver, Miles Teller, and Scarlett Johansson"
-    },
-    {
-      "id": "292a0a3731a03493",
-      "title": "Fatherland",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-28T23:30:00.000Z",
-      "endTime": "2026-11-29T00:52:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/fatherland/",
-      "description": "OPENS NOVEMBER 20 | In 1949, the writer Thomas Mann (Hanns Zischler), returning from sixteen years of exile in the US, and his daughter Erika (Sandra Hüller) drive across a divided Germany, from the Allied-occupied city of Frankfurt to Soviet-controlled Weimar."
-    },
-    {
-      "id": "f8886cbb70b48c19",
-      "title": "The Only Living Pickpocket in New York",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-28T23:45:00.000Z",
-      "endTime": "2026-11-29T01:13:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/the-only-living-pickpocket-in-new-york/",
-      "description": "OPENS OCTOBER 30 | When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it."
-    },
-    {
-      "id": "f0d967435356e16d",
-      "title": "The Family Stone – Nov. 28",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-29T00:00:00.000Z",
-      "endTime": "2026-11-29T02:00:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/the-family-stone/",
-      "description": "MERRY LITTLE | Saturday, November 28 at 7:00pm | An uptight businesswoman accompanies her boyfriend to his eccentric and outgoing family's annual Christmas celebration and finds that she's a fish out of water in their free-spirited way of life. Starring Diane Keaton, Craig T. Nelson, Sarah Jessica Parker, Rachel McAdams (and more!)"
-    },
-    {
-      "id": "5336d26e792b259e",
-      "title": "The Misanthrope – Nov. 28 & Dec. 6",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Comedy",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-29T00:00:00.000Z",
-      "endTime": "2026-11-29T02:00:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/misanthrope-ntlive/",
-      "description": "NATIONAL THEATRE LIVE | Saturday, November 28 and Sunday, December 6 | Sandra Oh (Killing Eve) plays the title role in this razor-sharp reimagining of Molière’s classic dark comedy. Telling the truth isn’t always that simple."
-    },
-    {
-      "id": "7c1fa1203b7ae8bd",
-      "title": "The Only Living Pickpocket in New York",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-29T01:30:00.000Z",
-      "endTime": "2026-11-29T02:58:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/the-only-living-pickpocket-in-new-york/",
-      "description": "OPENS OCTOBER 30 | When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it."
-    },
-    {
-      "id": "e6017d6cc180416f",
-      "title": "Club Kid",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-29T01:40:00.000Z",
-      "endTime": "2026-11-29T03:42:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/clubkid/",
-      "description": "OPENS FRIDAY NOVEMBER 20 | A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had. Written, directed by, and starring Jordan Firstman."
-    },
-    {
-      "id": "bf9e738fe557cf2c",
-      "title": "Paper Tiger",
-      "venue": "The Little Theatre",
-      "address": "240 East Ave",
-      "neighborhood": "East End",
-      "category": "Movies",
-      "coordinates": {
-        "lat": 43.1544,
-        "lng": -77.5959
-      },
-      "startTime": "2026-11-29T01:50:00.000Z",
-      "endTime": "2026-11-29T03:45:00.000Z",
-      "weekday": "Saturday",
-      "source": "The Little Theatre",
-      "link": "https://thelittle.org/paper-tiger-2026/",
-      "description": "OPENS WEDNESDAY, NOVEMBER 25 | Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences. Starring Adam Driver, Miles Teller, and Scarlett Johansson"
-    },
-    {
-      "id": "cf1a0176d4741189",
+      "id": "abb9fdf9567b7262",
       "title": "Wild Horse Nine",
       "venue": "The Little Theatre",
       "address": "240 East Ave",
@@ -340,30 +214,84 @@
         "lat": 43.1544,
         "lng": -77.5959
       },
-      "startTime": "2026-11-29T02:00:00.000Z",
-      "endTime": "2026-11-29T03:58:00.000Z",
-      "weekday": "Saturday",
+      "startTime": "2026-11-29T23:15:00.000Z",
+      "endTime": "2026-11-30T01:13:00.000Z",
+      "weekday": "Sunday",
       "source": "The Little Theatre",
       "link": "https://thelittle.org/wildhorsenine/",
       "description": "OPENS NOVEMBER 6 | Shortly before the 1973 Chilean coup, CIA agents Chris (John Malkovich) and Lee (Sam Rockwell) are dispatched from Santiago to Easter island by their bureau chief, MJ (Steve Buscemi). Spy shenanigans ensue. Written and directed by Martin McDonagh (In Bruges, The Banshees of Inisherin)."
     },
     {
-      "id": "b2aaba033e5dc044",
-      "title": "Industrial Saturday",
-      "venue": "Vertex",
-      "address": "169 N Chestnut St",
-      "neighborhood": "",
-      "category": "live-music",
+      "id": "8db2c78cb73f257b",
+      "title": "Paper Tiger",
+      "venue": "The Little Theatre",
+      "address": "240 East Ave",
+      "neighborhood": "East End",
+      "category": "Movies",
       "coordinates": {
-        "lat": 43.16135,
-        "lng": -77.61052
+        "lat": 43.1544,
+        "lng": -77.5959
       },
-      "startTime": "2026-11-29T03:00:00.000Z",
-      "endTime": "2026-11-29T07:00:00.000Z",
-      "weekday": "Saturday",
-      "source": "recurring",
-      "link": "",
-      "description": "Vertex late-night industrial set. Cover stays cheap."
+      "startTime": "2026-11-29T23:30:00.000Z",
+      "endTime": "2026-11-30T01:25:00.000Z",
+      "weekday": "Sunday",
+      "source": "The Little Theatre",
+      "link": "https://thelittle.org/paper-tiger-2026/",
+      "description": "OPENS WEDNESDAY, NOVEMBER 25 | Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences. Starring Adam Driver, Miles Teller, and Scarlett Johansson"
+    },
+    {
+      "id": "e445366620d774d2",
+      "title": "Club Kid",
+      "venue": "The Little Theatre",
+      "address": "240 East Ave",
+      "neighborhood": "East End",
+      "category": "Movies",
+      "coordinates": {
+        "lat": 43.1544,
+        "lng": -77.5959
+      },
+      "startTime": "2026-11-29T23:45:00.000Z",
+      "endTime": "2026-11-30T01:47:00.000Z",
+      "weekday": "Sunday",
+      "source": "The Little Theatre",
+      "link": "https://thelittle.org/clubkid/",
+      "description": "OPENS FRIDAY NOVEMBER 20 | A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had. Written, directed by, and starring Jordan Firstman."
+    },
+    {
+      "id": "3cf7bb55e0f18bb6",
+      "title": "Hook (1991) – Nov. 25 & 29",
+      "venue": "The Little Theatre",
+      "address": "240 East Ave",
+      "neighborhood": "East End",
+      "category": "Movies",
+      "coordinates": {
+        "lat": 43.1544,
+        "lng": -77.5959
+      },
+      "startTime": "2026-11-30T00:00:00.000Z",
+      "endTime": "2026-11-30T02:00:00.000Z",
+      "weekday": "Sunday",
+      "source": "The Little Theatre",
+      "link": "https://thelittle.org/hook-merrylittle/",
+      "description": "MERRY LITTLE | Wednesday, November 25 and Sunday, November 29 | The beloved 1991 Peter Pan sequel, directed by Steven Spielberg, starring Dustin Hoffman and Robin Williams. Celebrating 35 years of \"Bangarang!\""
+    },
+    {
+      "id": "e41b14c65eec7156",
+      "title": "Roy From Space – Nov. 29",
+      "venue": "The Little Theatre",
+      "address": "240 East Ave",
+      "neighborhood": "East End",
+      "category": "Movies",
+      "coordinates": {
+        "lat": 43.1544,
+        "lng": -77.5959
+      },
+      "startTime": "2026-11-30T00:00:00.000Z",
+      "endTime": "2026-11-30T02:00:00.000Z",
+      "weekday": "Sunday",
+      "source": "The Little Theatre",
+      "link": "https://thelittle.org/roy-from-space/",
+      "description": "WORLD OF ANIMATION | Sunday, November 29 at 7pm | One of the first animated films produced in Mexico. An emperor threatens to destroy Earth, while Roy and his companions are thrown into a series of adventures that include romance, robot fights and space battles."
     }
   ]
 }
